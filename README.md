@@ -373,3 +373,7 @@ This project is licensed under the MIT License — see the [LICENSE](./LICENSE) 
 **[Website](https://supabase.com) • [Documentation](https://supabase.com/docs) • [Community](https://github.com/supabase/supabase/discussions) • [Twitter](https://twitter.com/supabase)**
 
 </div>
+
+## Openstead Studio
+
+See the [Openstead Studio setup guide](openstead/README.md) for local Studio configuration.
